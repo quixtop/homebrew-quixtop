@@ -25,8 +25,8 @@
 class Ctrltvd < Formula
   desc "Mac companion for ctrlTV — pairs with your Android TV and serves its dashboard"
   homepage "https://ctrl.quixtop.com"
-  url "https://github.com/quixtop/homebrew-quixtop/releases/download/ctrltv-v0.1.4/ctrltvd-0.1.4.tar.gz"
-  sha256 "3b3c15519c98d5c83e0f2141d53c3c015fefd2ab2b09b938cece8e91d450080e"
+  url "https://github.com/quixtop/homebrew-quixtop/releases/download/ctrltv-v0.1.5/ctrltvd-0.1.5.tar.gz"
+  sha256 "cb31519dfeb8bbcf701c4bdc7378fd94f4f97c143335dce889b76bd14a96dc21"
 
   # The screen reader's OCR is Apple's Vision framework (pyobjc): a Linux brew is refused here, not at the first sync.
   depends_on :macos
