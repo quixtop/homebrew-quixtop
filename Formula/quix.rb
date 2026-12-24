@@ -40,7 +40,7 @@
 class Quix < Formula
   desc "Local engine for quix — Telegram and Gmail for the strm web client"
   homepage "https://quixtop.com"
-  version "0.2.26"
+  version "0.2.27"
   license "MIT"
 
   # xuni reads NotebookLM through the engine with `notebooklm-py`, which the engine installs into its own environment
@@ -50,11 +50,11 @@ class Quix < Formula
   on_macos do
     on_arm do
       url "https://github.com/quixtop/homebrew-quixtop/releases/download/v#{version}/quix-#{version}-darwin-arm64"
-      sha256 "29c069e4a7b31f3311709edee69d499be15b4909283e609a67f25d0786f0ccfe"
+      sha256 "cb8829053f0940fb455d9f3a2bf6c98a724ddf916077f47c7735549248e49ee1"
     end
     on_intel do
       url "https://github.com/quixtop/homebrew-quixtop/releases/download/v#{version}/quix-#{version}-darwin-x64"
-      sha256 "c7d86726537ce1cf8c4c96fb04012994e5faa08400e8bd4eaf296fe554e1f0d7"
+      sha256 "351c31a845d6d046f3c3e4786935218f5c60cb885033123c07c79baaea00c9c6"
     end
   end
 
@@ -67,11 +67,11 @@ class Quix < Formula
   on_linux do
     on_arm do
       url "https://github.com/quixtop/homebrew-quixtop/releases/download/v#{version}/quix-#{version}-linux-arm64"
-      sha256 "2628c76fc1170a6d221fa5373e13c5d5e8d5545a8377375bc26d3c5e01ef8991"
+      sha256 "9a5ebda870b5e28af86356e15ad93accbfcd120bd8144bdff9c60a71e3492826"
     end
     on_intel do
       url "https://github.com/quixtop/homebrew-quixtop/releases/download/v#{version}/quix-#{version}-linux-x64"
-      sha256 "8139655eb24fb5bcde3c9c69f8ca95c7715ca39c5f2a3aa115bbffdff9aa789c"
+      sha256 "90daa46711d01c2c8feba156039528a5620fe0b60000f38a5d4dbe2495afc37f"
     end
   end
 
